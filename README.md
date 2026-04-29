@@ -15,5 +15,11 @@ This is the 'hashline edit' tool extracted from https://github.com/code-yeongyu/
       "path/to/*sql": "ask"
     }
     ```
+4. Create a new `hashline-edit.ts` file to export this tool:
 
-4. Restart opencode
+  ```typescript
+  import tool from "./omo-hashline-edit/hashline-edit"
+  export default tool;
+  ```
+
+5. Restart opencode
