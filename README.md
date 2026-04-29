@@ -4,6 +4,8 @@ This is the 'hashline edit' tool extracted from https://github.com/code-yeongyu/
 
 ## Usage
 
+Read https://opencode.ai/docs/custom-tools/ first.
+
 1. Clone this repo into `~/.config/opencode/tools`
 2. Install the `diff` package in `~/.config/opencode` - eg `pnpm i 'diff^8'`
 3. Update opencode permissions to use this tool, eg:
